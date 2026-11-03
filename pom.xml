@@ -112,8 +112,8 @@
         <liberty.runtime.version>${version.openliberty-runtime}</liberty.runtime.version>
 
         <!-- Wildfly -->
-        <version.wildfly-runtime>41.0.1.Final</version.wildfly-runtime>
-        <version.wildfly-maven-plugin>6.0.1.Final</version.wildfly-maven-plugin>
+        <version.wildfly-runtime>42.0.0.Final</version.wildfly-runtime>
+        <version.wildfly-maven-plugin>6.2.0.Final</version.wildfly-maven-plugin>
         <version.wildfly-jar-maven-plugin>13.0.0.Final</version.wildfly-jar-maven-plugin>
         <version.wildfly-galleon-maven-plugin>5.2.8.Final</version.wildfly-galleon-maven-plugin>
         <version.jboss-logmanager>3.2.2.Final</version.jboss-logmanager>
