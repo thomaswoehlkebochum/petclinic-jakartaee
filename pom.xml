@@ -87,7 +87,7 @@
         <version.org.eclipse.microprofile>7.1</version.org.eclipse.microprofile>
 
         <!-- Database JDBC Driver -->
-        <version.postgresql.driver>42.7.13</version.postgresql.driver>
+        <version.postgresql.driver>42.7.15</version.postgresql.driver>
 
         <!-- JAX-RS JSON -->
         <version.org.jboss.resteasy>7.0.2.Final</version.org.jboss.resteasy>
@@ -133,7 +133,7 @@
 
         <!-- Glassfish -->
         <glassfish.version>8.0.5</glassfish.version>
-        <version.arquillian-glassfish-server-managed>2.2.1</version.arquillian-glassfish-server-managed>
+        <version.arquillian-glassfish-server-managed>2.2.3</version.arquillian-glassfish-server-managed>
 
         <!-- maven Plugin Versions -->
         <version.org.projectlombok.lombok>1.18.46</version.org.projectlombok.lombok>
